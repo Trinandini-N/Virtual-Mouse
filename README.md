@@ -11,11 +11,7 @@ PyAutoGUI
 
 📦 Installation
 
-1.Clone the repository:
-git clone https://github.com/your-username/virtual-mouse.git
-cd virtual-mouse
-
-2.Install dependencies:
+1.Install dependencies:
 pip install opencv-python
 pip install mediapipe==0.10.8
 pip install pyautogui
